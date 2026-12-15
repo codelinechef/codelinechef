@@ -2,7 +2,7 @@
 
 **AI Engineer · Python Backend & Generative AI** — building production-grade agentic systems, RAG pipelines, and the APIs that serve them.
 
-📍 Bangalore, India · 💼 AI Software Developer at **CanopusGBS**
+📍 Bangalore, India · 💼 AI Engineer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-codelinechef-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/codelinechef)
 [![GitHub](https://img.shields.io/badge/GitHub-codelinechef-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/codelinechef?tab=repositories)
